@@ -1,0 +1,23 @@
+{
+  "id": "./",
+  "lang": "cs",
+  "name": "Call me maybe · Webdomov",
+  "short_name": "Call me maybe",
+  "description": "Hovory, klienti, kalendář a zprávy týmu Webdomov.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef4fd",
+  "theme_color": "#eef4fd",
+  "categories": ["business", "productivity"],
+  "icons": [
+    { "src": "./icons/hub-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./icons/hub-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "./icons/hub-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Moji klienti", "url": "./#/moji" },
+    { "name": "Kalendář", "url": "./#/kalendar" },
+    { "name": "Volat", "url": "./#/call" }
+  ]
+}
